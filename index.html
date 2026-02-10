@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Random Image Viewer</title>
+
+    <style>
+        body {
+            background-color: #f2f2f2;
+            font-family: Verdana, sans-serif;
+            text-align: center;
+        }
+
+        #gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            padding: 30px;
+        }
+
+        #gallery img {
+            width: 100%;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        #gallery img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+<h1>Random Gallery</h1>
+<p>Every refresh shows new images</p>
+
+<div id="gallery"></div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

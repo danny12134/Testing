@@ -1,0 +1,12 @@
+const photoList = [
+    "https://picsum.photos/id/110/400/300",
+    "https://picsum.photos/id/120/400/300",
+    "https://picsum.photos/id/130/400/300",
+    "https://picsum.photos/id/140/400/300",
+    "https://picsum.photos/id/150/400/300",
+    "https://picsum.photos/id/160/400/300",
+    "https://picsum.photos/id/170/400/300",
+    "https://picsum.photos/id/180/400/300"
+];
+
+export { photoList };
